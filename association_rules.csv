@@ -1,0 +1,16 @@
+antecedent,consequent,support,confidence,lift
+education=Prof-school,occupation=Prof-specialty,0.013916666666666667,0.8067632850241546,6.21782878631333
+occupation=Farming-fishing,workclass=Self-emp-not-inc,0.01575,0.4896373056994819,5.923031923784055
+marital_status=Separated,relationship=Unmarried,0.01575,0.4725,4.391944229279628
+education=Masters,occupation=Prof-specialty,0.02725,0.4969604863221885,3.83013862290704
+marital_status=Widowed,relationship=Unmarried,0.010916666666666667,0.39221556886227543,3.645690802747719
+marital_status=Divorced,relationship=Unmarried,0.05275,0.3680232558139535,3.420820348386864
+relationship=Unmarried,marital_status=Divorced,0.05275,0.4903175832687839,3.420820348386864
+relationship=Wife,sex=Female,0.04516666666666667,1.0,3.088803088803089
+education=Prof-school,income=>50K,0.013083333333333334,0.7584541062801933,3.0177219082766307
+workclass=Self-emp-inc,occupation=Exec-managerial,0.01475,0.39775280898876403,2.894501945339702
+marital_status=Never-married,relationship=Own-child,0.1275,0.4043340380549683,2.8030089293238705
+relationship=Own-child,marital_status=Never-married,0.1275,0.8838821490467937,2.80300892932387
+workclass=Local-gov,occupation=Prof-specialty,0.02375,0.3566958698372966,2.7491011162797427
+workclass=Federal-gov,occupation=Adm-clerical,0.011,0.3283582089552239,2.671388818618771
+marital_status=Widowed,sex=Female,0.023166666666666665,0.8323353293413174,2.5709199361893975
